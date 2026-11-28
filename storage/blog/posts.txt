@@ -1,0 +1,22 @@
+CIS 047 - BLOG posts
+
+2026-11-28 10:53:51am -- From: Faken Userson <Fakenuserson@gmail.com>
+Subject: My First Post
+Message:
+This is my first test post.
+---
+2026-11-28 10:56:20am -- From: Nexten Examplion <Nextenexamplion@gmail.com>
+Subject: My Second Post
+Message:
+Here's my second post: cats & dogs say <b>Hello</b>.
+---
+2026-11-28 11:01:52am -- From: ErrorsonSecond <Errorsonsecond@gmail.com>
+Subject: Error 2
+Message:
+Checking second error
+---
+2026-11-28 11:03:11am -- From: Errorson.        Second <Errorsonsecond@gmail.com>
+Subject: Error 2
+Message:
+Incorrect user name
+---

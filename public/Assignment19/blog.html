@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit a Blog Post</title>
+</head>
+<body>
+    <main>
+        <h1>Submit a Blog Post</h1>
+        <p>Practice with a made-up name and email address.</p>
+
+        <form action="blog.php" method="post">
+            <fieldset>
+                <legend>Your Information</legend>
+
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" autocomplete="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" autocomplete="email" required>
+            </fieldset>
+
+            <p>
+                <label for="subject">Subject:</label>
+                <input type="text" name="subject" id="subject" required>
+            </p>
+            <p>
+                <label for="message">Message:</label>
+                <textarea name="message" id="message" rows="5" required></textarea>
+            </p>
+
+            <button type="submit">Submit Blog Post</button>
+        </form>
+    </main>
+</body>
+</html>
