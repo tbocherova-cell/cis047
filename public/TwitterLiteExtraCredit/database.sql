@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS twitter_lite_db CHARACTER SET utf8mb4;
+USE twitter_lite_db;
+CREATE TABLE IF NOT EXISTS blog_posts (
+ post_id INT AUTO_INCREMENT PRIMARY KEY,
+ author_name VARCHAR(100) NOT NULL,
+ author_email VARCHAR(100) NOT NULL,
+ post_subject VARCHAR(255) NOT NULL,
+ post_content TEXT NOT NULL,
+ post_password VARCHAR(255) NOT NULL,
+ post_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) CHARACTER SET utf8mb4;
